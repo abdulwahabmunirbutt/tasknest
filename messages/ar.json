@@ -1,0 +1,156 @@
+{
+  "Common": {
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب",
+    "getStarted": "ابدأ الآن",
+    "learnMore": "المزيد",
+     "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "fullName": "الاسم الكامل",
+    "or": "أو",
+    "continueWithGoogle": "المتابعة باستخدام Google",
+    "haveAccount": "لديك حساب بالفعل؟",
+    "noAccount": "ليس لديك حساب؟"
+  },
+  "Navbar": {
+    "title": "تاسك نيست",
+    "products": "الميزات",
+    "pricing": "الأسعار",
+    "about": "عن التطبيق",
+    "contact": "تواصل معنا"
+  },
+  "Hero": {
+    "title": "نظم مهامك،\nحرر ذهنك.",
+    "subtitle": "تاسك نيست هو منظمك اليومي البسيط المصمم لإضفاء الوضوح على يومك. بدون فوضى، فقط تركيز.",
+    "cta": "ابدأ التنظيم مجاناً"
+  },
+   "Features": {
+     "title": "لماذا تاسك نيست؟",
+     "quickAdd": "إضافة سريعة",
+     "quickAddDesc": "سجل أفكارك فوراً بضغطة زر.",
+     "nests": "أعشاش ذكية",
+     "nestsDesc": "جمع مهامك في فئات بديهية.",
+     "focus": "وضع التركيز",
+     "focusDesc": "ركز على ما يهمك اليوم."
+  },
+  "Landing": {
+    "badge": "تاسك نيست v1.0 مُتاح الآن",
+    "explore": "اكتشف الميزات",
+    "powerfullySimple": "بساطة قوية",
+    "everythingYouNeed": "كل ما تحتاجه، ولا شيء مما لا يهمك.",
+    "designedForFlow": "صُمم للانسيابية، وبُني للتركيز.",
+    "visualProgress": "تقدم مرئي",
+    "visualProgressDesc": "تتبع زخمك اليومي بمخططات بيانية جميلة وبسيطة.",
+    "smartStatus": "الحالة الذكية",
+    "smartStatusDesc": "يصنف المهام تلقائيًا بناءً على الأولوية والمواعيد النهائية.",
+    "focusTimer": "مؤقت التركيز",
+    "focusTimerDesc": "نماذج بومودورو مدمجة لمساعدتك على البقاء في المنطقة.",
+    "comingSoon": "قريباً",
+    "pricingTitle": "أسعار بسيطة وشفافة",
+    "pricingDesc": "نحن نضع اللمسات الأخيرة على خطط Pro. يحصل المتبنون الأوائل (مثلك) على وصول خاص.",
+    "proPlan": "خطة Pro",
+    "joinWaitlist": "انضم إلى قائمة الانتظار",
+    "aboutTitle": "عن تاسك نيست",
+    "aboutDesc": "نؤمن بأن أدوات الإنتاجية أصبحت معقدة للغاية. وُلد تاسك نيست من رغبة في العودة إلى الأساسيات: <bold>التقاط، تنظيم، تركيز.</bold> لا ذكاء اصطناعي متضخم، لا فوضى، فقط مساحة نظيفة لعقلك.",
+    "trustedBy": "موثوق به من قبل فرق منتجة",
+    "tasksCompleted": "مهمة مكتملة",
+    "activeNests": "أعشاش نشطة",
+    "focusScore": "نتيجة التركيز",
+    "clutter": "فوضى",
+    "heroMockup": {
+        "greeting": "صباح الخير، {name}!",
+        "pending": "لديك {count} مهام ذات أولوية عالية اليوم.",
+        "task1": "مراجعة نظام التصميم Q4",
+        "task1Meta": "فريق التصميم • اليوم",
+        "task2": "المزامنة الأسبوعية مع الهندسة",
+        "task2Meta": "المنتج • غداً",
+        "task3": "تحديث التوثيق",
+        "task3Meta": "المستندات • الأسبوع القادم"
+    }
+  },
+  "Footer": {
+    "copyright": "© 2024 تاسك نيست. جميع الحقوق محفوظة.",
+    "mission": "تبسيط الإنتاجية الشخصية.",
+    "product": "المنتج",
+    "features": "الميزات",
+    "pricing": "الأسعار",
+    "earlyAccess": "وصول مبكر",
+    "company": "الشركة",
+    "about": "عن التطبيق",
+    "blog": "المدونة",
+    "connect": "تواصل معنا",
+    "builtWith": "صُنع بـ ❤️ لأشخاص منتجين."
+  },
+  "Dashboard": {
+    "overview": "نظرة عامة",
+    "myTasks": "مهامي",
+    "settings": "الإعدادات",
+    "manage": "إدارة",
+    "viewAll": "عرض الكل",
+    "yourNests": "أعشاشك",
+    "todayTasks": "مهام اليوم",
+    "goodMorning": "صباح الخير، {name}!",
+    "pendingTasks": "لديك <bold>{count} مهام</bold> معلقة اليوم.",
+    "focusText": "ركز على {count} عناصر ذات أولوية عالية.",
+    "dailyProgress": "التقدم اليومي",
+    "pending": "قيد الانتظار",
+    "completed": "مكتملة",
+    "tasksCount": "{count} مهام",
+    "quickAddPlaceholder": "ما الذي يجب القيام به؟",
+    "searchPlaceholder": "ابحث عن المهام، الأعشاش، أو الوسوم...",
+    "mockTasks": {
+        "task1": "تصميم لوحة تحكم TaskNest",
+        "task1Desc": "إنشاء الشريط الجانبي وتخطيط الشبكة الرئيسي.",
+        "task2": "شراء البقالة",
+        "task3": "الجري الصباحي"
+    },
+    "mockNests": {
+        "work": "العمل",
+        "personal": "شخصي",
+        "fitness": "اللياقة",
+        "learning": "التعلم"
+    },
+    "CreateTask": {
+        "title": "إنشاء مهمة جديدة",
+        "taskTitle": "عنوان المهمة",
+        "placeholderTitle": "ما الذي يجب القيام به؟",
+        "description": "الوصف",
+        "placeholderDesc": "أضف تفاصيل...",
+        "dueDate": "تاريخ الاستحقاق",
+        "pickDate": "اختر تاريخًا",
+        "priority": "الأولوية",
+        "cancel": "إلغاء",
+        "create": "إنشاء مهمة"
+    },
+    "tasksDesc": "إدارة وتنظيم المهام الخاصة بك.",
+    "nestsDesc": "نظم مهامك في فئات.",
+    "createNest": "إنشاء عش",
+    "TaskDetail": {
+        "noDescription": "لم يتم تقديم وصف.",
+        "dueDate": "تاريخ الاستحقاق",
+        "noDueDate": "لا يوجد تاريخ استحقاق",
+        "priority": "الأولوية",
+        "nest": "العش",
+        "attachments": "المرفقات",
+        "uploadText": "انقر للتحميل أو اسحب وأفلت",
+        "uploadFormats": "SVG, PNG, JPG أو PDF (بحد أقصى 5 ميجابايت)",
+        "close": "إغلاق",
+        "save": "حفظ التغييرات"
+    }
+  },
+  "Settings": {
+    "title": "الإعدادات",
+    "subtitle": "إدارة حسابك وتفضيلاتك.",
+    "profile": "الملف الشخصي",
+    "fullName": "الاسم الكامل",
+    "email": "البريد الإلكتروني",
+    "saveChanges": "حفظ التغييرات",
+    "preferences": "التفضيلات",
+    "darkMode": "الوضع الداكن",
+    "darkModeDesc": "التبديل بين الوضع الفاتح والداكن."
+  },
+  "LocaleSwitcher": {
+    "label": "تغيير اللغة",
+    "locale": "{locale, select, en {English} ar {العربية} other {غير معروف}}"
+  }
+}

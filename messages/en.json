@@ -1,0 +1,132 @@
+{
+  "Common": {
+    "login": "Log In",
+    "signup": "Sign Up",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full Name",
+    "or": "or",
+    "continueWithGoogle": "Continue with Google",
+    "haveAccount": "Already have an account?",
+    "noAccount": "Don't have an account?"
+  },
+  "Navbar": {
+    "title": "TaskNest",
+    "products": "Features",
+    "pricing": "Pricing",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "title": "Nest Your Tasks,\nFree Your Mind.",
+    "subtitle": "TaskNest is the minimalist daily organizer designed to bring clarity to your chaos. No clutter, just focus.",
+    "cta": "Start Nesting for Free"
+  },
+  "Features": {
+     "title": "Why TaskNest?",
+     "quickAdd": "Quick Add",
+     "quickAddDesc": "Capture thoughts instantly with one click.",
+     "nests": "Smart Nests",
+     "nestsDesc": "Group tasks into intuitive categories.",
+     "focus": "Focus Mode",
+     "focusDesc": "Highlight what matters most today."
+  },
+  "Landing": {
+    "badge": "TaskNest v1.0 is Live",
+    "explore": "Explore Features",
+    "powerfullySimple": "Powerfully Simple",
+    "everythingYouNeed": "Everything you need, nothing you don't.",
+    "designedForFlow": "Designed for flow, built for focus.",
+    "visualProgress": "Visual Progress",
+    "visualProgressDesc": "Track your daily momentum with beautiful, simple charts.",
+    "smartStatus": "Smart Status",
+    "smartStatusDesc": "Auto-categorizes tasks based on priority and due dates.",
+    "focusTimer": "Focus Timer",
+    "focusTimerDesc": "Built-in Pomodoro mockups to help you stay in the zone.",
+    "comingSoon": "Coming Soon",
+    "pricingTitle": "Simple, Transparent Pricing",
+    "pricingDesc": "We're finalizing our Pro plans. Early adopters (like you) get special access.",
+    "proPlan": "Pro Plan",
+    "joinWaitlist": "Join Waitlist",
+    "aboutTitle": "About TaskNest",
+    "aboutDesc": "We believe productivity tools have become too complex. TaskNest was born from a desire to return to basics: <bold>Capture, Organize, Focus.</bold> No AI bloat, no clutter, just a clean space for your mind.",
+    "trustedBy": "TRUSTED BY PRODUCTIVE TEAMS",
+    "tasksCompleted": "Tasks Completed",
+    "activeNests": "Active Nests",
+    "focusScore": "Focus Score",
+    "clutter": "Clutter",
+    "heroMockup": {
+        "greeting": "Good Morning, {name}!",
+        "pending": "You have {count} high-priority tasks today.",
+        "task1": "Review Q4 Design System",
+        "task1Meta": "Design Team • Today",
+        "task2": "Weekly Sync with Engineering",
+        "task2Meta": "Product • Tomorrow",
+        "task3": "Update Documentation",
+        "task3Meta": "Docs • Next Week"
+    }
+  },
+  "Footer": {
+    "copyright": "© 2024 TaskNest. All rights reserved.",
+    "mission": "Simplifying personal productivity.",
+    "product": "Product",
+    "features": "Features",
+    "pricing": "Pricing",
+    "earlyAccess": "Early Access",
+    "company": "Company",
+    "about": "About",
+    "blog": "Blog",
+    "connect": "Connect",
+    "builtWith": "Built with ❤️ for productive people."
+  },
+  "Dashboard": {
+    "overview": "Overview",
+    "myTasks": "My Tasks",
+    "settings": "Settings",
+    "manage": "Manage",
+    "viewAll": "View All",
+    "yourNests": "Your Nests",
+    "todayTasks": "Today's Tasks",
+    "goodMorning": "Good Morning, {name}!",
+    "pendingTasks": "You have <bold>{count} tasks</bold> pending today.",
+    "focusText": "Focus on the {count} high priority items.",
+    "dailyProgress": "Daily Progress",
+    "pending": "Pending",
+    "completed": "Completed",
+    "tasksCount": "{count} tasks",
+    "quickAddPlaceholder": "What needs to be done?",
+    "searchPlaceholder": "Search tasks, nests, or tags...",
+    "mockTasks": {
+        "task1": "Design TaskNest Dashboard",
+        "task1Desc": "Create the sidebar and main grid layout.",
+        "task2": "Buy Groceries",
+        "task3": "Morning Run"
+    },
+    "mockNests": {
+        "work": "Work",
+        "personal": "Personal",
+        "fitness": "Fitness",
+        "learning": "Learning"
+    },
+    "CreateTask": {
+        "title": "Create New Task",
+        "taskTitle": "Task Title",
+        "placeholderTitle": "What needs to be done?",
+        "attachments": "Attachments",
+        "uploadText": "Click to upload or drag and drop",
+        "uploadFormats": "SVG, PNG, JPG or PDF (max. 5MB)",
+        "close": "Close",
+        "save": "Save Changes"
+    },
+    "tasksDesc": "Manage and organize your to-dos.",
+    "nestsDesc": "Organize your tasks into categories.",
+    "createNest": "Create Nest"
+  },
+  "Settings": {
+    "title": "Settings",
+    "label": "Change language",
+    "locale": "{locale, select, en {English} ar {Arabic} other {Unknown}}"
+  }
+}
