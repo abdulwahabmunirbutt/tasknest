@@ -1,13 +1,20 @@
 import {Link} from '@/i18n/routing';
-import {useTranslations} from 'next-intl';
+import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {Button} from '@/components/ui/button';
 import {Input} from '@/components/ui/input';
 import {Label} from '@/components/ui/label';
 import { LayoutGrid } from 'lucide-react';
 
-export default function SignupPage() {
-  const tCommon = useTranslations('Common');
+export default async function SignupPage({
+  params
+}: {
+  params: Promise<{locale: string}>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
 
+  const tCommon = await getTranslations('Common');
+  
   return (
     <div className="flex flex-col space-y-6">
       <div className="flex flex-col items-center space-y-2 text-center">

@@ -114,6 +114,20 @@
         "title": "Create New Task",
         "taskTitle": "Task Title",
         "placeholderTitle": "What needs to be done?",
+        "description": "Description",
+        "placeholderDesc": "Add details...",
+        "dueDate": "Due Date",
+        "pickDate": "Pick a date",
+        "priority": "Priority",
+        "cancel": "Cancel",
+        "create": "Create Task"
+    },
+    "TaskDetail": {
+        "noDescription": "No description provided.",
+        "dueDate": "Due Date",
+        "noDueDate": "No due date",
+        "priority": "Priority",
+        "nest": "Nest",
         "attachments": "Attachments",
         "uploadText": "Click to upload or drag and drop",
         "uploadFormats": "SVG, PNG, JPG or PDF (max. 5MB)",
@@ -126,6 +140,14 @@
   },
   "Settings": {
     "title": "Settings",
+    "subtitle": "Manage your account settings and preferences.",
+    "profile": "Profile",
+    "fullName": "Full Name",
+    "email": "Email",
+    "saveChanges": "Save Changes",
+    "preferences": "Preferences",
+    "darkMode": "Dark Mode",
+    "darkModeDesc": "Switch between light and dark themes.",
     "label": "Change language",
     "locale": "{locale, select, en {English} ar {Arabic} other {Unknown}}"
   }
